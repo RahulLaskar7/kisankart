@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f7faff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f0f9ff;
+  padding: 10px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+#logo img {
+  height: 70px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #003300;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-actions a {
+  color: #007e33;
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links li a.active {
+  color: #007e33;
+  font-weight: bold;
+}
+.nav-actions .register-btn {
+  background-color: #007e33;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.nav-actions .register-btn a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Support Section */
+.support-section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.support-section h1 {
+  font-size: 2.5rem;
+  color: #005c25;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Contact Form */
+.support-form {
+  margin-top: 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.support-form h2 {
+  color: #007e33;
+  margin-bottom: 20px;
+}
+
+.support-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.support-form input,
+.support-form textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.support-form button {
+  width: fit-content;
+  align-self: flex-start;
+  padding: 10px 20px;
+  background-color: #007e33;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FAQ Section */
+.faq {
+  margin-top: 60px;
+  text-align: left;
+}
+
+.faq h2 {
+  margin-bottom: 20px;
+  color: #005c25;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+}
+
+.faq-item h3 {
+  font-size: 1.2rem;
+  color: #007e33;
+}
+
+.faq-item p {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 5px;
+}

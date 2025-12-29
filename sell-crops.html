@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sell Crops - KisanKart</title>
+  <link rel="stylesheet" href="sell-crops.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div id="logo">
+      <img src="img/logo.png" width="70px" alt="KisanKart Logo">
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="buy-crops.html">Buy Crops</a></li>
+        <li><a href="sell-crops.html" class="active">Sell Crops</a></li>
+        <li><a href="pricing.html">Pricing Plans</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html">Login</a>
+      <div class="nav-actions">
+      <button class="register-btn"><a href="register.html">Register</a></button>
+    </div>
+    </div>
+  </header>
+
+  <!-- Sell Form -->
+  <main class="sell-section">
+    <h1>Sell Your Crops on KisanKart</h1>
+    <p class="subtitle">Fill the form below to list your crops for buyers</p>
+
+    <form class="sell-form">
+      <input type="text" placeholder="Farmer Name" required />
+      <input type="text" placeholder="Crop Name" required />
+      <input type="number" placeholder="Quantity (in KG)" required />
+      <input type="text" placeholder="Location" required />
+      <input type="number" placeholder="Price per KG (₹)" required />
+      <textarea placeholder="Additional Details (optional)" rows="4"></textarea>
+      <button type="submit">List Crop</button>
+    </form>
+  </main>
+
+</body>
+</html>
